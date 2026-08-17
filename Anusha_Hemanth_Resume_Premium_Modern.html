@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anusha Hemanth - Product Specialist Resume</title>
+    <style>
+        :root {
+            color-scheme: light;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: #ffffff;
+            font-size: 10pt;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            position: relative;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+            color: white;
+            padding: 32px 40px 28px 40px;
+            position: relative;
+        }
+
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(90deg, #d97706 0%, #ea580c 100%);
+        }
+
+        .name {
+            font-size: 32pt;
+            font-weight: 300;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 13pt;
+            font-weight: 600;
+            color: #fbbf24;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .tagline {
+            font-size: 9.5pt;
+            color: #e2e8f0;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+        .contact-bar {
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 9pt;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #e2e8f0;
+        }
+
+        .contact-icon {
+            width: 14px;
+            height: 14px;
+            fill: #fbbf24;
+        }
+
+        /* Main Layout */
+        .main-container {
+            display: flex;
+            min-height: calc(297mm - 140px);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 32%;
+            background: #f8fafc;
+            padding: 28px 24px;
+            border-right: 3px solid #d97706;
+        }
+
+        .sidebar-section {
+            margin-bottom: 26px;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .sidebar-heading {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #1a365d;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #d97706;
+        }
+
+        .competency-list {
+            list-style: none;
+        }
+
+        .competency-list li {
+            font-size: 9pt;
+            color: #4a5568;
+            margin-bottom: 7px;
+            padding-left: 12px;
+            position: relative;
+            line-height: 1.4;
+        }
+
+        .competency-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #d97706;
+            font-weight: bold;
+        }
+
+        .skill-group {
+            margin-bottom: 14px;
+        }
+
+        .skill-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skill-category {
+            font-size: 9pt;
+            font-weight: 700;
+            color: #1a365d;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .skill-items {
+            font-size: 8.5pt;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+
+        .cert-item {
+            margin-bottom: 12px;
+            font-size: 9pt;
+        }
+
+        .cert-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #2d3748;
+            line-height: 1.3;
+            margin-bottom: 2px;
+        }
+
+        .cert-org {
+            font-size: 8.5pt;
+            color: #718096;
+        }
+
+        .education-item {
+            font-size: 9pt;
+        }
+
+        .degree {
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 3px;
+            line-height: 1.3;
+        }
+
+        .school {
+            font-size: 8.5pt;
+            color: #4a5568;
+            margin-bottom: 2px;
+        }
+
+        .edu-years {
+            font-size: 8.5pt;
+            color: #718096;
+        }
+
+        /* Main Content */
+        .content {
+            width: 68%;
+            padding: 28px 40px 40px 32px;
+        }
+
+        .content-section {
+            margin-bottom: 24px;
+        }
+
+        .section-heading {
+            font-size: 11pt;
+            font-weight: 700;
+            color: #1a365d;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 12px;
+            padding-left: 12px;
+            border-left: 4px solid #d97706;
+            padding-bottom: 4px;
+        }
+
+        .summary-text {
+            font-size: 10pt;
+            color: #4a5568;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        /* Key Impact Strip */
+        .key-impact {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin: 20px 0 24px 0;
+            padding: 18px;
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: 4px;
+            border: 1px solid #f59e0b;
+        }
+
+        .impact-item {
+            text-align: center;
+        }
+
+        .impact-number {
+            font-size: 20pt;
+            font-weight: 700;
+            color: #d97706;
+            display: block;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .impact-label {
+            font-size: 7.5pt;
+            color: #78350f;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        /* Experience */
+        .experience-item {
+            margin-bottom: 22px;
+            position: relative;
+            padding-left: 16px;
+        }
+
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 8px;
+            height: 8px;
+            background: #d97706;
+            border-radius: 50%;
+        }
+
+        .company-header {
+            margin-bottom: 10px;
+        }
+
+        .company-name {
+            font-size: 11.5pt;
+            font-weight: 700;
+            color: #1a365d;
+            margin-bottom: 2px;
+        }
+
+        .company-description {
+            font-size: 8.5pt;
+            color: #718096;
+            font-style: italic;
+        }
+
+        .role-header {
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .role-title {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #2c5282;
+        }
+
+        .role-dates {
+            font-size: 9pt;
+            color: #718096;
+            font-weight: 500;
+        }
+
+        .role-bullets {
+            list-style: none;
+            margin-top: 6px;
+        }
+
+        .role-bullets li {
+            font-size: 9.5pt;
+            color: #4a5568;
+            margin-bottom: 6px;
+            padding-left: 14px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .role-bullets li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #d97706;
+            font-weight: bold;
+        }
+
+        /* AI Projects */
+        .ai-projects {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            padding: 20px;
+            border-radius: 4px;
+            border-left: 4px solid #2c5282;
+            margin-top: 20px;
+        }
+
+        .ai-project {
+            margin-bottom: 16px;
+        }
+
+        .ai-project:last-child {
+            margin-bottom: 0;
+        }
+
+        .ai-project-header {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+
+        .ai-number {
+            font-size: 9pt;
+            font-weight: 700;
+            color: #2c5282;
+            background: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .ai-project-name {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #1e40af;
+        }
+
+        .ai-tech {
+            font-size: 8pt;
+            color: #6366f1;
+            background: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-left: 8px;
+        }
+
+        .ai-description {
+            font-size: 9pt;
+            color: #475569;
+            line-height: 1.5;
+            padding-left: 32px;
+        }
+
+        /* Page 2 specific */
+        .page-2-header {
+            background: #f8fafc;
+            padding: 16px 40px;
+            border-bottom: 3px solid #d97706;
+        }
+
+        .page-2-name {
+            font-size: 14pt;
+            font-weight: 600;
+            color: #1a365d;
+            letter-spacing: 1px;
+        }
+
+        .page-2-title {
+            font-size: 9pt;
+            color: #718096;
+        }
+
+        /* Print optimization */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            .page {
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+            }
+
+            .page:last-child {
+                page-break-after: auto;
+            }
+
+            * {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PAGE 1 -->
+    <div class="page">
+        <!-- Header -->
+        <div class="header">
+            <div class="name">ANUSHA HEMANTH</div>
+            <div class="title">PRODUCT SPECIALIST</div>
+            <div class="tagline">Product Validation · Release Readiness · Enterprise SaaS · AI Product Workflows</div>
+            <div class="contact-bar">
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    anusha.hemanth95@gmail.com
+                </div>
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    +91-8971217701
+                </div>
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    linkedin.com/in/anushahemanth
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Container -->
+        <div class="main-container">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <!-- Core Competencies -->
+                <div class="sidebar-section">
+                    <div class="sidebar-heading">Core Competencies</div>
+                    <ul class="competency-list">
+                        <li>Product Validation & Feature Testing</li>
+                        <li>Release Readiness & Communications</li>
+                        <li>Product Operations</li>
+                        <li>Product Enablement & Adoption</li>
+                        <li>Use-Case & Persona Development</li>
+                        <li>Design Partner Programs</li>
+                        <li>Voice of the Customer</li>
+                        <li>Defect & Gap Analysis</li>
+                        <li>Requirements Analysis</li>
+                        <li>Customer Onboarding</li>
+                        <li>Cross-Functional Collaboration</li>
+                        <li>Stakeholder Alignment</li>
+                        <li>AI-Assisted Product Workflows</li>
+                    </ul>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="sidebar-section">
+                    <div class="sidebar-heading">Technical Skills</div>
+
+                    <div class="skill-group">
+                        <div class="skill-category">AI & Automation</div>
+                        <div class="skill-items">Microsoft Copilot Studio, Power Automate, AI agent design, generative-AI content workflows, Azure AI fundamentals</div>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-category">Product & Platforms</div>
+                        <div class="skill-items">Whatfix Digital Adoption Platform, enterprise LMS administration, sandbox environment validation, data integration & data quality platforms, cloud & hybrid platforms</div>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-category">Analysis & Delivery</div>
+                        <div class="skill-items">Product analytics, customer feedback analysis, use-case & test-scenario design, structured content architecture, HTML/CSS</div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="sidebar-section">
+                    <div class="sidebar-heading">Certifications</div>
+
+                    <div class="cert-item">
+                        <div class="cert-name">Azure AI Fundamentals (AI-900)</div>
+                        <div class="cert-org">Microsoft · Jul 2026</div>
+                    </div>
+
+                    <div class="cert-item">
+                        <div class="cert-name">Project Management Fundamentals</div>
+                        <div class="cert-org">Udemy · Nov 2024</div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="sidebar-section">
+                    <div class="sidebar-heading">Education</div>
+
+                    <div class="education-item">
+                        <div class="degree">Bachelor of Engineering (B.E.)</div>
+                        <div class="school">Electronics Engineering</div>
+                        <div class="school">Sambhram Institute of Technology</div>
+                        <div class="school">Bengaluru</div>
+                        <div class="edu-years">2013 – 2017</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="content">
+                <!-- Professional Summary -->
+                <div class="content-section">
+                    <div class="section-heading">Professional Summary</div>
+                    <p class="summary-text">Product Specialist with 8 years in enterprise SaaS spanning product validation, release readiness, implementation, and customer adoption across data integration, data quality, and digital adoption platforms. Partner daily with Product Management, Engineering, and QA to validate features against real customer use cases—surfacing usability, configuration, and workflow gaps before release across 20+ release cycles. Designed and built 3 AI agents (Microsoft Copilot Studio, Power Automate) that automate product demo generation, test-scenario creation, and business-process intake.</p>
+                </div>
+
+                <!-- Key Impact -->
+                <div class="key-impact">
+                    <div class="impact-item">
+                        <span class="impact-number">8+</span>
+                        <span class="impact-label">Years<br>Experience</span>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">20+</span>
+                        <span class="impact-label">Release<br>Initiatives</span>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">~15</span>
+                        <span class="impact-label">Feature<br>Areas</span>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">3</span>
+                        <span class="impact-label">AI Agents<br>Built</span>
+                    </div>
+                </div>
+
+                <!-- Professional Experience -->
+                <div class="content-section">
+                    <div class="section-heading">Professional Experience</div>
+
+                    <!-- PRECISELY - Current Role -->
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">PRECISELY</div>
+                            <div class="company-description">Enterprise SaaS · Data Integration · Data Quality · Cloud & Hybrid Platforms</div>
+                        </div>
+
+                        <div class="role-header">
+                            <div class="role-title">Product Specialist | Product Validation & Release Readiness</div>
+                            <div class="role-dates">Jul 2025 – Present</div>
+                        </div>
+
+                        <ul class="role-bullets">
+                            <li>Own feature validation and release-readiness activities across ~15 enterprise SaaS feature areas—connectivity, UI modernization, platform navigation, sandbox workflows, and compliance—acting as the customer's voice before every release.</li>
+                            <li>Led persona- and use-case-based validation with Product, QA, and Engineering, verifying intended workflows and surfacing usability, navigation, configuration, and terminology gaps before release.</li>
+                            <li>Delivered release readiness for 20+ release initiatives through pre-production validation, release communications, known-limitations documentation, and customer-readiness activities.</li>
+                            <li>Identified 10+ defects, troubleshooting gaps, and product-feedback issues, and drove ~15 recommendations spanning UI wording, navigation, configuration complexity, datasource clarity, and release accuracy.</li>
+                            <li>Partnered on Design Partner Program engagements across Healthcare/Insurance and Banking/Financial Services—leading internal kickoff alignment, workshop preparation, and customer-relevant use-case development.</li>
+                        </ul>
+                    </div>
+
+                    <!-- PRECISELY - Previous Role 1 -->
+                    <div class="experience-item">
+                        <div class="role-header">
+                            <div class="role-title">Senior Instructional Designer | Product Adoption & Enablement</div>
+                            <div class="role-dates">May 2023 – Jul 2025</div>
+                        </div>
+
+                        <ul class="role-bullets">
+                            <li>Expanded charter from enablement into product adoption, customer experience, and cross-functional product collaboration across enterprise SaaS; earned promotion to Senior Instructional Designer II.</li>
+                            <li>Partnered with Product Management, Engineering, Customer Success, and Marketing to streamline onboarding, simplify complex workflows, and accelerate adoption of new capabilities.</li>
+                            <li>Analyzed customer feedback and product analytics to pinpoint adoption gaps and refine user experiences, in-product guidance, and release support.</li>
+                        </ul>
+                    </div>
+
+                    <!-- PRECISELY - Previous Role 2 -->
+                    <div class="experience-item">
+                        <div class="role-header">
+                            <div class="role-title">Senior Information Developer I | Product Experience & Self-Service</div>
+                            <div class="role-dates">Jun 2022 – May 2023</div>
+                        </div>
+
+                        <ul class="role-bullets">
+                            <li>Translated complex product capabilities into intuitive onboarding journeys, product tours, demonstrations, and self-service experiences in partnership with Product Management, Engineering, and Customer Success.</li>
+                            <li>Improved consistency and scalability of product knowledge by driving migration to a structured content architecture and owning customer-facing content across multiple product areas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="page">
+        <!-- Page 2 Header -->
+        <div class="page-2-header">
+            <div class="page-2-name">ANUSHA HEMANTH</div>
+            <div class="page-2-title">Product Specialist | Product Validation & Release Readiness</div>
+        </div>
+
+        <div class="main-container">
+            <div class="sidebar">
+                <!-- Additional metrics or visual element -->
+                <div class="sidebar-section">
+                    <div class="sidebar-heading">Key Achievements</div>
+                    <ul class="competency-list">
+                        <li>300+ customers enabled</li>
+                        <li>50+ client implementations</li>
+                        <li>95% implementation success</li>
+                        <li>3 certification programs launched</li>
+                        <li>10+ defects surfaced pre-release</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content">
+                <!-- Continue Professional Experience -->
+                <div class="content-section">
+                    <div class="section-heading">Professional Experience (Continued)</div>
+
+                    <!-- WHATFIX -->
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">WHATFIX</div>
+                            <div class="company-description">Digital Adoption Platform · SaaS</div>
+                        </div>
+
+                        <div class="role-header">
+                            <div class="role-title">Senior Content Strategist | Customer Enablement & Adoption</div>
+                            <div class="role-dates">Jul 2019 – Jun 2022</div>
+                        </div>
+
+                        <ul class="role-bullets">
+                            <li>Launched 3 customer certification programs within 3 quarters, establishing scalable paths to product proficiency, feature awareness, and adoption.</li>
+                            <li>Delivered enablement programs to 300+ customers, partners, SMEs, and internal teams, converting first-hand feedback on adoption challenges into product-improvement recommendations.</li>
+                            <li>Partnered with Product, Customer Success, and Marketing on feature launches, onboarding journeys, role-based learning paths, and Digital Adoption Platform experiences.</li>
+                            <li>Owned enterprise LMS implementation and configuration, and built interactive simulations that simplified complex SaaS workflows.</li>
+                        </ul>
+                    </div>
+
+                    <!-- FORADIAN TECHNOLOGIES -->
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">FORADIAN TECHNOLOGIES</div>
+                        </div>
+
+                        <div class="role-header">
+                            <div class="role-title">Implementation Engineer | Client Implementation & Adoption</div>
+                            <div class="role-dates">Jul 2018 – Jun 2019</div>
+                        </div>
+
+                        <ul class="role-bullets">
+                            <li>Delivered 50+ client implementations in 12 months at a 95% implementation success rate, translating business requirements into configured product solutions.</li>
+                            <li>Conducted 150+ web-based training sessions and webinars, accelerating product adoption and end-user proficiency.</li>
+                            <li>Increased product usage by 5% through a client renewal initiative spanning 50+ customers and 100+ requirement-driven tasks, and lifted customer engagement 5% via structured follow-ups and feature guidance.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- AI Projects -->
+                <div class="content-section">
+                    <div class="section-heading">AI Product Innovation</div>
+
+                    <div class="ai-projects">
+                        <div class="ai-project">
+                            <div class="ai-project-header">
+                                <span class="ai-number">01</span>
+                                <span class="ai-project-name">AI Product Demo Agent</span>
+                            </div>
+                            <div class="ai-description">
+                                Designed an AI-powered workflow that transforms feature information and structured use cases into complete product demonstrations—automating scripting, product navigation, narration, and video generation—eliminating repetitive demo preparation and standardizing Sales Engineering enablement.
+                            </div>
+                        </div>
+
+                        <div class="ai-project">
+                            <div class="ai-project-header">
+                                <span class="ai-number">02</span>
+                                <span class="ai-project-name">Test Scenario Agent</span>
+                            </div>
+                            <div class="ai-description">
+                                Built an AI agent that generates persona-based validation and test scenarios directly from feature documentation, improving consistency and coverage of product validation for Product Quality Engineering and User Assistance teams.
+                            </div>
+                        </div>
+
+                        <div class="ai-project">
+                            <div class="ai-project-header">
+                                <span class="ai-number">03</span>
+                                <span class="ai-project-name">HR Recruitment Agent</span>
+                                <span class="ai-tech">Copilot Studio + Power Automate</span>
+                            </div>
+                            <div class="ai-description">
+                                Architected a unified adaptive-card requisition form with conditional logic for department rules, role detection, country-to-currency mapping, and on-call eligibility, replacing a fragmented multi-form intake process for HR teams and hiring managers.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
